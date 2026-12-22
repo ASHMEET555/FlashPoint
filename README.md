@@ -1,6 +1,5 @@
 # ⚡ FlashPoint v2.0: Real-Time Geopolitical Intelligence Platform
 
-# ⚡ FlashPoint: Real-Time Geopolitical Intelligence Platform
 
 > **"While other AI models tell you what happened yesterday, FlashPoint tells you what is happening right now."**
 
